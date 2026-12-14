@@ -7,7 +7,7 @@ dependencies:
     - filter.format.unb_libraries_basic
     - node.type.page
   module:
-    - text
+    - text_with_summary
 _core:
   default_config_hash: rUop-8b6hvxxDYbv-KobTfNIBNbPY9qOPl8f6kBNSpw
 id: node.page.body
